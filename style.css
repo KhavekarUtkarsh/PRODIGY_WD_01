@@ -1,0 +1,628 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.center {
+  max-width: 1320px;
+  margin: auto;
+}
+
+#container {
+  background-color: #1b2137;
+  height: 370px;
+}
+
+.border {
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+#header {
+  padding: 10px;
+  max-width: 1320px;
+  margin: auto;
+  height: 70px;
+}
+
+#navbar {
+  display: flex;
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1200px;
+  border-radius: 10px;
+
+  background-color: transparent;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#navbar.scrolled {
+  background-color: #0426a5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  padding: 10px;
+}
+
+#navigation_bar {
+  margin: auto;
+}
+
+#navigation_bar ul {
+  display: flex;
+}
+
+#navigation_bar ul li {
+  list-style: none;
+  padding: 0px 30px;
+}
+
+#navigation_bar ul li a {
+  text-decoration: none;
+  color: #212B36;
+  font-size: 16px;
+  color: #fff;
+}
+
+#navigation_bar ul li a:hover {
+  color: #5d6b9d;
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 70px;
+  right: 0;
+  width: 250px;
+  height: auto;
+  background-color: #0426a5;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+  padding: 20px;
+  border-radius: 0 0 0 10px;
+}
+
+.mobile-menu.open {
+  transform: translateX(0);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  display: none;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  padding: 50px 20px;
+}
+
+.mobile-menu ul li {
+  margin: 20px 0;
+}
+
+.mobile-menu ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.mobile-menu ul li a:hover {
+  color: #5d6b9d;
+}
+
+
+#home {
+  color: #fff;
+  margin-top: 10px;
+  padding-top: 50px;
+  text-align: center;
+}
+
+#home h1 {
+  font-size: 60px;
+  color: #ffffff;
+}
+
+#home p {
+  font-size: 20px;
+  color: #c7d1f3;
+  padding-top: 30px;
+  max-width: 551px;
+  margin: auto;
+}
+
+#about {
+  margin-top: 60px;
+
+}
+
+#about span {
+  font-size: 30px;
+  display: block;
+  width: 150px;
+  padding: 10px;
+  background-color: #1b2137;
+  color: #fff;
+}
+
+#about h2 {
+  text-align: center;
+  color: #1f1f1f;
+  padding-bottom: 3px;
+  font-size: 30px;
+}
+
+#about p {
+  padding: 15px;
+  max-width: 1000px;
+  margin: auto;
+  font-size: 20px;
+  line-height: 45px;
+}
+
+#internships {
+  padding-top: 100px;
+}
+
+#internships span {
+  font-size: 30px;
+  display: block;
+  width: 165px;
+  padding: 10px;
+  background-color: #1b2137;
+  color: #fff;
+}
+
+#internships .card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px;
+  margin-top: 120px;
+}
+
+#internships .card .div {
+  height: 300px;
+  width: 350px;
+  margin: auto;
+  padding: 20px;
+}
+
+#internships .card .div:hover {
+  transform: translateY(2px);
+  transition: ease-in.3s;
+  background-color: #1b2137;
+  color: #ffffff;
+}
+
+#internships .card .div h3 {
+  width: 250px;
+  margin: auto;
+  text-align: center;
+}
+
+.paragraph {
+  height: 225px;
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+}
+
+.paragraph p {
+  line-height: 30px;
+  text-align: center;
+}
+
+.btn {
+  display: block;
+  width: 130px;
+  margin: auto;
+  padding: 10px;
+  border: 2px solid black;
+  font-family: "Inter", sans-serif;
+  cursor: pointer;
+  border-radius: 30px;
+  height: 50px;
+  font-size: 15px;
+}
+
+.btn:hover {
+  transition: ease-out 0.5s;
+  color: #ffffff;
+  background-color: #1b2137;
+  border-color: white;
+}
+
+#faqs {
+  margin-top: 50px;
+}
+
+#faqs span {
+  font-size: 30px;
+  display: block;
+  width: 100px;
+  padding: 10px;
+  background-color: #1b2137;
+  color: #fff;
+}
+
+#faqs .container {
+  width: 90%;
+  margin: 15px auto;
+  border-bottom: 1px solid #ddd;
+}
+
+.questions {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+}
+
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  font-size: 18px;
+}
+
+.answer p {
+  padding: 0 15px 15px;
+  color: #555;
+}
+
+.message {
+  width: 50%;
+}
+
+#contact {
+  margin-top: 60px;
+}
+
+#contact h3 {
+  font-size: 20px;
+}
+
+#contact_us {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: auto;
+}
+
+#contact_us .Img {
+  width: 100%;
+  height: 50%;
+  margin-top: 30px;
+}
+
+#contact_us div h2 {
+  font-size: 30px;
+}
+
+.contact span {
+  font-size: 30px;
+  display: block;
+  width: 175px;
+  padding: 10px;
+  margin-bottom: 30px;
+  background-color: #1b2137;
+  color: #fff;
+}
+
+.image {
+  height: 35px;
+  width: 50px;
+}
+
+.connect {
+  margin-bottom: 40px;
+  display: flex;
+  padding: 10px
+}
+
+.connect span:nth-child(2) {
+  line-height: 30px;
+}
+
+#footer {
+  background-color: #1b2137;
+  color: #ffffff;
+}
+
+.footer_section {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 0px 80px 0px;
+}
+
+.foot {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.foot img {
+  height: 60px;
+  width: 150px;
+}
+
+.foot ul li {
+  list-style: none;
+  line-height: 40px;
+}
+
+.foot ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+.foot ul li a:hover {
+  color: #5d6b9d;
+  transform: translateX(2px);
+}
+
+.foot ul li .logo_img {
+  height: 25px;
+  width: 40px;
+}
+
+._foot {
+  width: 25%;
+  gap: 25px;
+}
+
+.foot span:first-child {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+
+
+@media only screen and (max-width: 1400px) {
+  #navbar {
+    max-width: 800px;
+  }
+
+  .footer_section,
+  #about,
+  #internships,
+  #faqs,
+  #contact {
+    max-width: 900px;
+  }
+}
+
+
+@media only screen and (max-width: 1000px) {
+  #navbar {
+    max-width: 710px;
+  }
+
+  .footer_section,
+  #about,
+  #faqs,
+  #contact {
+    max-width: 750px;
+  }
+
+  #about span,
+  #faqs span,
+  #internships span,
+  .contact span {
+    margin: auto;
+  }
+
+  #about h2 {
+    margin-top: 40px;
+  }
+
+  #internships .card {
+    margin-top: 0px;
+  }
+
+  #contact_us {
+    margin-top: 40px;
+  }
+}
+
+@media only screen and (max-width: 800px) {
+  .footer_section {
+    max-width: 550px;
+    display: block;
+  }
+
+  .foot {
+    margin-left: 150px;
+  }
+
+  .foot span {
+    margin-left: 55px;
+    margin-top: 30px;
+  }
+
+  .foot ul li a {
+    margin-left: 70px;
+    max-width: 30px;
+  }
+
+  ._foot {
+    width: 195px;
+  }
+
+  ._foot p {
+    width: 300px;
+  }
+
+  #faqs .container {
+    max-width: 460px;
+  }
+
+  #navigation_bar {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  #navbar {
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+
+  #navbar {
+    max-width: 95%;
+  }
+
+  #home h1 {
+    font-size: 40px;
+  }
+
+  #home p {
+    font-size: 16px;
+  }
+
+  #about h2 {
+    font-size: 24px;
+  }
+
+  #about p {
+    font-size: 16px;
+    line-height: 30px;
+  }
+
+  #internships .card {
+    padding: 20px;
+    gap: 10px;
+  }
+
+  #internships .card .div {
+    width: 100%;
+    height: auto;
+  }
+
+  .paragraph {
+    height: auto;
+  }
+
+  #faqs .container {
+    max-width: 95%;
+  }
+
+  .footer_section {
+    padding: 50px 0;
+  }
+
+  .foot {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .foot span {
+    margin-left: 0;
+  }
+
+  .foot ul {
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .foot ul li a {
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  ._foot {
+    text-align: center;
+  }
+
+  ._foot p {
+    width: 100%;
+    margin-left: 170px;
+  }
+
+  ._foot img {
+    margin-left: 190px;
+  }
+
+  ._foot .spans {
+    max-width: 200px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .Foot{
+    margin: auto;
+  }
+
+  #contact_us {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #contact_us .Img {
+    height: 70px;
+    margin-bottom: 20px;
+  }
+
+  .message {
+    width: 100%;
+  }
+
+  .mobile-menu {
+    width: 200px;
+  }
+
+}
+
+@media only screen and (max-width: 500px){
+
+  ._foot img {
+    margin-left: 150px;
+  }
+
+  ._foot p {
+    width: 100%;
+    margin-left: 125px;
+  }
+}
